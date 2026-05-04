@@ -1,0 +1,9 @@
+{
+    "type": "module",
+    "dependencies": {
+        "gsap": "^3.15.0"
+    },
+    "devDependencies": {
+        "prettier": "3.8.3"
+    }
+}

@@ -1,0 +1,13 @@
+# Ignore artifacts
+node_modules
+dist
+build
+package-lock.json
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore GSAP distribution files
+gsap-public/
+gsap.min.js

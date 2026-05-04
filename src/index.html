@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learning GSAP</title>
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 200vh;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background-color: #1a1a1a;
+    }
+
+    .heading {
+      color: #ffffff;
+      font-size: 2.5rem;
+      margin: 20px;
+    }
+    .box1 {
+      width: 200px;
+      height: 200px;
+      background-color: #e35959;
+      margin: 20px;
+      border-radius: 2.5rem;
+    }
+    .box2 {
+      width: 200px;
+      height: 200px;
+      background-color: #37d737;
+      margin: 20px;
+      border-radius: 2.5rem;
+    }
+    .box3 {
+      width: 200px;
+      height: 200px;
+      background-color: #5858d0;
+      margin: 20px;
+      border-radius: 2.5rem;
+    }
+    .play-btn,
+    .reverse-btn,
+    .rotate-btn,
+    .timeline-btn {
+      padding: 10px 20px;
+      font-size: 1.2rem;
+      margin: 20px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      background-color: #333333;
+    }
+
+    .reverse-btn {
+      background-color: #555555;
+      color: #ffffff;
+    }
+    .rotate-btn {
+      padding: 10px 20px;
+      font-size: 1.2rem;
+      margin: 20px;
+      cursor: pointer;
+      border: none;
+      border-radius: 5px;
+      background-color: #333333;
+      color: #ffffff;
+    }
+
+    .hero{
+        display:grid;
+        grid-template-columns: 1fr 1fr ;
+        
+    }
+  </style>
+
+  <body>
+    <div class="container">
+      <h1 class="heading">Learning GSAP</h1>
+      <div class="hero">
+        <div class="box-group">
+          <div class="box1"></div>
+          <div class="box2"></div>
+          <div class="box3"></div>
+        </div>
+        <div class="">
+          <button class="play-btn">Play</button>
+          <button class="reverse-btn">Reverse</button>
+          <button class="rotate-btn">Rotate</button>
+          <button class="timeline-btn">Timeline</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
